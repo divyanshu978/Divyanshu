@@ -11,7 +11,7 @@
 - 🎓 B.Tech IT @ IIIT Bhopal  
 - 💻 Full-stack developer (React, Next.js, Node.js)  
 - 🔗 Building **Web3 & Blockchain applications**  
-- 🧠 Solved **200+ DSA problems (LeetCode)**  
+- 🧠 Solved **400+ DSA problems (LeetCode)**  
 - 🏆 **3★ CodeChef**  
 - ⚡ Love building scalable & real-world impactful apps  
 
